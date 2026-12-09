@@ -1,0 +1,26 @@
+
+
+
+
+
+
+Check the hostname:
+hostname
+
+
+Check the graphics card:
+lspci | grep -i vga
+
+
+Check BIOS or UEFI mode:
+ls /sys/firmware/efi
+
+
+If it says No such file or directory, Ubuntu is currently booted in Legacy BIOS mode.
+
+Check the available hard drives:
+lsblk -o NAME,SIZE,MODEL,MOUNTPOINT
+
+
+Check the disk serial numbers:
+lsblk -d -o NAME,SIZE,MODEL,SERIAL
